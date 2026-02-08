@@ -5,7 +5,7 @@ layout: default
   {{ content }}
 
   <section class="recent-notes">
-    <h2>Recent Notes</h2>
+    <h2>Recent Research</h2>
     <ul class="note-list">
       {% assign sorted_notes = site.notes | sort: 'date' | reverse %}
       {% for note in sorted_notes limit:10 %}

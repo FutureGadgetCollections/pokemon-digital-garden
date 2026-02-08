@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "WebSearch",
+      "WebFetch(domain:www.psacard.com)",
+      "WebFetch(domain:support.psacard.com)",
+      "WebFetch(domain:www.kokutech.com)",
+      "WebFetch(domain:www.cardlens.com)",
+      "WebFetch(domain:www.blowoutforums.com)",
+      "WebFetch(domain:www.elitefourum.com)",
+      "WebFetch(domain:www.theslabvault.com)",
+      "WebFetch(domain:www.arizonatcg.com)",
+      "Bash(git -C \"C:\\\\Users\\\\nguye\\\\IdeaProjects\\\\FutureGadgetLabs\\\\pokemon-digital-garden\" status -u)"
+    ]
+  }
+}

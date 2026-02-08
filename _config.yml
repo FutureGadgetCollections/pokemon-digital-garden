@@ -1,6 +1,6 @@
 # Site settings
-title: Digital Garden
-description: A personal knowledge base and digital garden
+title: Pokemon Collector's Research Garden
+description: A digital garden for Pokemon TCG collecting research, market analysis, and investment insights
 baseurl: "" # subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site
 

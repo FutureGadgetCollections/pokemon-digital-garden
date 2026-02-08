@@ -4,18 +4,20 @@ layout: default
 <article class="note">
   <header class="note-header">
     <h1>{{ page.title }}</h1>
-    {% if page.tags %}
-    <div class="note-tags">
-      {% for tag in page.tags %}
-      <span class="tag">{{ tag }}</span>
-      {% endfor %}
+    <div class="note-header-meta">
+      {% if page.status %}
+      <span class="note-status status-{{ page.status }}">
+        {{ page.status }}
+      </span>
+      {% endif %}
+      {% if page.tags %}
+      <div class="note-tags">
+        {% for tag in page.tags %}
+        <span class="tag">{{ tag }}</span>
+        {% endfor %}
+      </div>
+      {% endif %}
     </div>
-    {% endif %}
-    {% if page.status %}
-    <div class="note-status status-{{ page.status }}">
-      {{ page.status }}
-    </div>
-    {% endif %}
   </header>
 
   <div class="note-content">

@@ -1,19 +1,19 @@
-/* CSS Variables */
+/* CSS Variables - Pokemon-inspired palette */
 :root {
-  --color-bg: #fffbf7;
-  --color-bg-secondary: #fff7f0;
-  --color-text: #2d3748;
-  --color-text-muted: #718096;
-  --color-primary: #6366f1;
-  --color-primary-hover: #4f46e5;
-  --color-accent: #f472b6;
-  --color-accent-soft: #fdf2f8;
+  --color-bg: #fffdf7;
+  --color-bg-secondary: #fef9e7;
+  --color-text: #1a202c;
+  --color-text-muted: #636e7f;
+  --color-primary: #cc0000;
+  --color-primary-hover: #a30000;
+  --color-accent: #3b4cca;
+  --color-accent-soft: #eef0fb;
   --color-border: #e2e8f0;
-  --color-tag-bg: #ede9fe;
-  --color-tag-text: #6d28d9;
+  --color-tag-bg: #fff3cd;
+  --color-tag-text: #856404;
   --color-code-bg: #fef3c7;
   --color-code-text: #92400e;
-  --color-link-bg: rgba(99, 102, 241, 0.1);
+  --color-link-bg: rgba(204, 0, 0, 0.08);
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
   --max-width: 720px;
@@ -53,7 +53,7 @@ body {
 .site-header {
   padding: var(--spacing-lg) 0;
   border-bottom: 2px solid transparent;
-  border-image: linear-gradient(90deg, var(--color-primary), var(--color-accent), #fb923c) 1;
+  border-image: linear-gradient(90deg, var(--color-primary), #ffcb05, var(--color-accent)) 1;
   margin-bottom: var(--spacing-xl);
 }
 
@@ -110,7 +110,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 { font-size: 2rem; color: var(--color-primary); }
-h2 { font-size: 1.5rem; color: #7c3aed; }
+h2 { font-size: 1.5rem; color: #1a202c; }
 h3 { font-size: 1.25rem; color: var(--color-text); }
 
 p {
@@ -171,8 +171,8 @@ pre code {
 blockquote {
   margin: var(--spacing-md) 0;
   padding: var(--spacing-md) var(--spacing-lg);
-  border-left: 4px solid var(--color-accent);
-  background: linear-gradient(135deg, var(--color-accent-soft) 0%, var(--color-bg) 100%);
+  border-left: 4px solid #ffcb05;
+  background: linear-gradient(135deg, #fffbeb 0%, var(--color-bg) 100%);
   border-radius: 0 8px 8px 0;
   font-style: italic;
 }
@@ -239,8 +239,8 @@ li {
 }
 
 .status-evergreen {
-  background: linear-gradient(135deg, #ddd6fe 0%, #c4b5fd 100%);
-  color: #5b21b6;
+  background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 100%);
+  color: #1e40af;
 }
 
 .status-badge {
@@ -256,14 +256,14 @@ li {
 .backlinks {
   margin-top: var(--spacing-xl);
   padding: var(--spacing-lg);
-  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 50%, #f0fdfa 100%);
+  background: linear-gradient(135deg, #fef9e7 0%, #fff8e1 50%, #fffde7 100%);
   border-radius: 12px;
-  border: 1px solid #d1fae5;
+  border: 1px solid #fde68a;
 }
 
 .backlinks h2 {
   font-size: 0.9rem;
-  color: #047857;
+  color: #92400e;
   margin-top: 0;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -280,7 +280,7 @@ li {
 }
 
 .backlinks a {
-  color: #047857;
+  color: #92400e;
 }
 
 /* Note metadata */
@@ -326,7 +326,7 @@ li {
   margin-top: var(--spacing-xl);
   padding: var(--spacing-lg) 0;
   border-top: 2px solid transparent;
-  border-image: linear-gradient(90deg, #fb923c, var(--color-accent), var(--color-primary)) 1;
+  border-image: linear-gradient(90deg, var(--color-accent), #ffcb05, var(--color-primary)) 1;
   font-size: 0.875rem;
   color: var(--color-text-muted);
 }

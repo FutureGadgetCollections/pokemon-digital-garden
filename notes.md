@@ -4,9 +4,9 @@ title: All Notes
 permalink: /notes/
 ---
 
-Browse all notes in this garden.
+Browse all research notes in this garden.
 
-## By Status
+## By Research Stage
 
 ### Evergreen
 {% assign evergreen = site.notes | where: "status", "evergreen" | sort: "title" %}
@@ -42,6 +42,58 @@ Browse all notes in this garden.
 </ul>
 {% else %}
 *No seedling notes yet.*
+{% endif %}
+
+---
+
+## By Category
+
+### Market Analysis
+{% assign market = site.notes | where_exp: "note", "note.tags contains 'market-analysis'" | sort: "title" %}
+{% if market.size > 0 %}
+<ul>
+{% for note in market %}
+  <li><a href="{{ note.url | relative_url }}">{{ note.title }}</a></li>
+{% endfor %}
+</ul>
+{% else %}
+*No market analysis notes yet.*
+{% endif %}
+
+### Card Sets & Expansions
+{% assign sets = site.notes | where_exp: "note", "note.tags contains 'sets'" | sort: "title" %}
+{% if sets.size > 0 %}
+<ul>
+{% for note in sets %}
+  <li><a href="{{ note.url | relative_url }}">{{ note.title }}</a></li>
+{% endfor %}
+</ul>
+{% else %}
+*No set analysis notes yet.*
+{% endif %}
+
+### Grading
+{% assign grading = site.notes | where_exp: "note", "note.tags contains 'grading'" | sort: "title" %}
+{% if grading.size > 0 %}
+<ul>
+{% for note in grading %}
+  <li><a href="{{ note.url | relative_url }}">{{ note.title }}</a></li>
+{% endfor %}
+</ul>
+{% else %}
+*No grading notes yet.*
+{% endif %}
+
+### Investment
+{% assign investment = site.notes | where_exp: "note", "note.tags contains 'investment'" | sort: "title" %}
+{% if investment.size > 0 %}
+<ul>
+{% for note in investment %}
+  <li><a href="{{ note.url | relative_url }}">{{ note.title }}</a></li>
+{% endfor %}
+</ul>
+{% else %}
+*No investment notes yet.*
 {% endif %}
 
 ---
